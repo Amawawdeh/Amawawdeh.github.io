@@ -1,486 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <!-- Basic Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdel Rahman Awawdeh - Civil Engineering PhD Candidate</title>
-    <meta name="description" content="Civil Engineering PhD candidate specializing in geotechnical engineering, machine learning, and remote sensing.">
-
-    <!-- SEO Meta Tags -->
-    <meta name="keywords" content="Civil Engineering, PhD Candidate, Machine Learning, Geotechnical Engineering, Remote Sensing">
-    <meta name="author" content="Abdel Rahman Awawdeh">
-
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Abdel Rahman Awawdeh - Civil Engineering PhD Candidate">
-    <meta property="og:description" content="Expertise in geotechnical engineering, machine learning, and remote sensing.">
-    <meta property="og:image" content="path_to_image.jpg">
-    <meta property="og:url" content="https://yourwebsite.com">
-    <meta property="og:type" content="website">
-
-    <!-- Fonts and Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-    <link rel="icon" href="path_to_favicon.ico" type="image/x-icon">
-
-    <!-- Styles -->
-    <style>
-        /* Reset and Basic Styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Montserrat', sans-serif;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        /* Container */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        /* Header */
-        header {
-            background-color: #0a4275;
-            color: #fff;
-            padding: 2rem 0;
-            text-align: center;
-        }
-
-        header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        header .subtitle {
-            font-size: 1.2rem;
-            margin-bottom: 1rem;
-        }
-
-        header .social-links a {
-            margin: 0 0.5rem;
-            display: inline-block;
-        }
-
-        header .social-links img {
-            width: 24px;
-            height: 24px;
-        }
-
-        .download-button {
-            display: inline-block;
-            background-color: #ff6b6b;
-            color: #fff;
-            padding: 0.75rem 1.5rem;
-            border-radius: 25px;
-            margin-top: 1rem;
-            font-weight: bold;
-            transition: background-color 0.3s ease;
-        }
-
-        .download-button:hover {
-            background-color: #ff4757;
-        }
-
-        /* Sections */
-        .section {
-            padding: 4rem 0;
-        }
-
-        .section.bg-light {
-            background-color: #f4f4f4;
-        }
-
-        .section h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 2rem;
-            margin-bottom: 2rem;
-            position: relative;
-            text-align: center;
-        }
-
-        .section h2::after {
-            content: '';
-            width: 60px;
-            height: 3px;
-            background-color: #0a4275;
-            display: block;
-            margin: 0.5rem auto 0;
-        }
-
-        /* Timeline */
-        .timeline {
-            position: relative;
-            margin: 2rem 0;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 50%;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background-color: #ddd;
-        }
-
-        .timeline-item {
-            position: relative;
-            width: 45%;
-            padding: 1rem;
-            background-color: #fff;
-            border-radius: 5px;
-            margin-bottom: 2rem;
-        }
-
-        .timeline-item h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-item h3 span {
-            font-size: 0.9rem;
-            color: #555;
-        }
-
-        .timeline-item p.institution {
-            font-style: italic;
-            color: #777;
-            margin-bottom: 1rem;
-        }
-
-        .timeline-item:nth-child(odd) {
-            left: 0;
-        }
-
-        .timeline-item:nth-child(even) {
-            left: 55%;
-        }
-
-        .timeline-item::after {
-            content: '';
-            position: absolute;
-            top: 20px;
-            right: -7px;
-            width: 15px;
-            height: 15px;
-            background-color: #0a4275;
-            border: 3px solid #fff;
-            border-radius: 50%;
-        }
-
-        .timeline-item:nth-child(even)::after {
-            left: -7px;
-        }
-
-        /* Experience */
-        .experience-item {
-            margin-bottom: 2rem;
-        }
-
-        .experience-item h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .experience-item p.company {
-            font-style: italic;
-            color: #777;
-            margin-bottom: 1rem;
-        }
-
-        .experience-item ul {
-            list-style-type: disc;
-            margin-left: 1.5rem;
-        }
-
-        /* Skills */
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-        }
-
-        .skill-category {
-            flex: 1 1 45%;
-            margin-bottom: 2rem;
-        }
-
-        .skill-category h3 {
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-        }
-
-        .skill-category ul {
-            list-style-type: none;
-        }
-
-        .skill-category ul li {
-            background-color: #0a4275;
-            color: #fff;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            display: inline-block;
-            margin: 0.25rem 0.25rem 0 0;
-        }
-
-        /* Publications and Presentations */
-        .publications, .presentations {
-            margin-bottom: 2rem;
-        }
-
-        .publications h3, .presentations h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .publications ul, .presentations ul {
-            list-style-type: none;
-        }
-
-        .publications ul li, .presentations ul li {
-            margin-bottom: 1rem;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #0a4275;
-            color: #fff;
-            text-align: center;
-            padding: 1rem 0;
-        }
-
-        /* Media Queries */
-        @media (max-width: 768px) {
-            .timeline::before {
-                left: 20px;
-            }
-
-            .timeline-item {
-                width: 100%;
-                left: 0 !important;
-                padding-left: 50px;
-            }
-
-            .timeline-item::after {
-                left: 13px !important;
-            }
-
-            .skills {
-                flex-direction: column;
-            }
-
-            .skill-category {
-                flex: 1 1 100%;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdel Rahman Awawdeh · Geotechnical Engineer</title>
+  <meta name="description" content="I’m Abdel Rahman Awawdeh, a geotechnical engineer with a focus on AI and data.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Abdel Rahman Awawdeh">
+  <meta property="og:description" content="Geotechnical engineer with a focus on AI and data.">
+  <meta property="og:image" content="https://amawawdeh.github.io/assets/awawdeh.jpg">
+  <meta property="og:image:alt" content="Abdel Rahman Awawdeh, geotechnical engineer. A mountain range etched in blue ink.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/aa.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
-<body>
-    <header>
-        <div class="container">
-            <h1>Abdel Rahman Awawdeh, EIT</h1>
-            <p class="subtitle">Civil Engineering PhD Candidate | Machine Learning Enthusiast</p>
-            <p>Email: <a href="mailto:abdel.resume96@gmail.com">abdel.resume96@gmail.com</a></p>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/awawdah-abdel-rahman/" target="_blank" aria-label="LinkedIn Profile">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn Icon">
-                </a>
-                <a href="https://github.com/Amawawdeh" target="_blank" aria-label="GitHub Profile">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub Icon">
-                </a>
-            </div>
-            <a href="https://raw.githubusercontent.com/Amawawdeh/Amawawdeh.github.io/main/Abdel%20Rahman%2C%20Resume.pdf" class="download-button" download>
-                Download Resume
-            </a>
+<body id="top">
+  <a class="skip" href="#about">Skip to biography</a>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diagonal" viewBox="0 0 24 24">
+      <path d="M4 20 20 4M5 4h15v15"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M12 2v20m-7-7 7 7 7-7"/>
+    </symbol>
+  </svg>
+
+  <main>
+    <div class="intro">
+      <img class="landscape" src="assets/strata.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      <header class="wrap masthead">
+        <a class="mark" href="#top" aria-label="Abdel Rahman Awawdeh, home">
+          <img src="assets/aa.svg" alt="" width="64" height="40">
+        </a>
+        <nav aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#background">Background</a>
+          <a href="#contact">Contact</a>
+          <button class="theme" type="button" hidden aria-label="Dark mode" aria-pressed="false">
+            <svg class="moon" aria-hidden="true" viewBox="0 0 28 28">
+              <path d="M26.1 18.1A12.6 12.6 0 0 1 9.8 1.9a12.5 12.5 0 1 0 16.3 16.2Z"/>
+            </svg>
+            <svg class="sun" aria-hidden="true" viewBox="0 0 28 28">
+              <circle cx="14" cy="14" r="6"/>
+              <path d="M14 1v4m0 18v4M1 14h4m18 0h4M4.8 4.8l2.8 2.8m12.8 12.8 2.8 2.8M4.8 23.2l2.8-2.8M20.4 7.6l2.8-2.8"/>
+            </svg>
+          </button>
+        </nav>
+      </header>
+
+      <div class="wrap introduction">
+        <h1>Abdel Rahman<br>Awawdeh<span>.</span></h1>
+        <p>I’m a geotechnical engineer with a focus on AI and data.</p>
+        <div class="links">
+          <a class="email" href="mailto:abdel.resume96@gmail.com" aria-label="Get in touch by email" title="abdel.resume96@gmail.com">
+            Get in touch
+            <svg aria-hidden="true" class="arrow"><use href="#diagonal"/></svg>
+          </a>
+          <a class="social" href="https://www.linkedin.com/in/awawdah-abdel-rahman/" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" d="M2.4.5h19.2a1.9 1.9 0 0 1 1.9 1.9v19.2a1.9 1.9 0 0 1-1.9 1.9H2.4a1.9 1.9 0 0 1-1.9-1.9V2.4A1.9 1.9 0 0 1 2.4.5ZM4 9.1v10.8h3.4V9.1H4Zm-.28-3.4a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm5.86 3.4v10.8H13v-5.36c0-1.46.29-2.81 2.05-2.81 1.74 0 1.78 1.61 1.78 2.92v5.25h3.4v-5.92c0-2.92-.63-5.14-4-5.14-1.63 0-2.74.9-3.18 1.74H13V9.1Z"/>
+            </svg>
+          </a>
+          <a class="social social-x" href="https://x.com/awawdeh_abd" aria-label="X profile" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" d="M.85 1.5h6.67l5.7 7.62 6.63-7.62h2.43l-7.93 9.1 8.8 11.9h-6.66l-6.06-8.15-7.07 8.15H.9l8.4-9.64Zm3.6 1.8L17.4 20.7h2.16L6.6 3.3Z"/>
+            </svg>
+          </a>
         </div>
-    </header>
-    
-    <main>
-        <section id="professional-summary" class="section">
-            <div class="container">
-                <h2>Professional Summary</h2>
-                <p>Civil Engineering PhD candidate with expertise in geotechnical engineering, machine learning, and remote sensing. Experienced in data analysis, programming, and structural design. Committed to advancing groundwater prediction, hydrological modeling, and sustainable engineering solutions.</p>
-            </div>
-        </section>
+      </div>
+      <div class="wrap more">
+        <a href="#about"><svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg>More about me</a>
+      </div>
+    </div>
 
-        <section id="work-authorization" class="section bg-light">
-            <div class="container">
-                <h2>Work Authorization</h2>
-                <p>Authorized to work in the United States.</p>
-            </div>
-        </section>
+    <section class="wrap profile" id="about" aria-labelledby="professional-summary">
+      <h2 id="professional-summary">About me<span>.</span></h2>
+      <div class="bio">
+        <p>My path through civil engineering has taken me from Jordan to California, Mississippi, and Tennessee.</p>
+        <p>Imagine drilling two boreholes a hundred feet apart. How much can we tell about the ground in between? That’s the kind of question that draws me to machine learning.</p>
+      </div>
+    </section>
 
-        <section id="education" class="section">
-            <div class="container">
-                <h2>Education</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <h3>PhD in Civil Engineering <span>(Defended Dissertation, October 2024)</span></h3>
-                        <p class="institution">University of Mississippi, Oxford, MS</p>
-                        <p>Specialization in geotechnical engineering and machine learning applications in civil engineering.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Master of Engineering, Civil Engineering <span>(July 2020)</span></h3>
-                        <p class="institution">University of the Pacific, Stockton, CA</p>
-                        <p>Focused on advanced structural analysis.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Bachelor of Science, Civil Engineering <span>(August 2018)</span></h3>
-                        <p class="institution">Jordan University of Science and Technology, Jordan</p>
-                        <p>Graduated with honors, emphasizing structural design.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <section class="wrap profile" id="background" aria-labelledby="education">
+      <h2 id="education">Background<span>.</span></h2>
+      <ul class="studies">
+        <li>
+          <h3>University of Mississippi</h3>
+          <p>Ph.D. in Civil Engineering</p>
+          <p class="place">Mississippi, USA</p>
+        </li>
+        <li>
+          <h3>University of the Pacific</h3>
+          <p>M.Eng. in Civil Engineering</p>
+          <p class="place">California, USA</p>
+        </li>
+        <li>
+          <h3>Jordan University of Science and Technology</h3>
+          <p>B.Sc. in Civil Engineering</p>
+          <p class="place">Irbid, Jordan</p>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-        <section id="work-experience" class="section bg-light">
-            <div class="container">
-                <h2>Work Experience</h2>
-                <div class="experience-item">
-                        <h3>Associate Consultant, Geotechnical Engineer</h3>
-                        <p class="company">WSP USA, Brentwood, TN <span>| January 2025 - Present</span></p>
-                        <ul>
-                            <li>Conduct subsurface investigations, soil analysis, and foundation engineering.</li>
-                            <li>Analyze geotechnical data and prepare technical reports.</li>
-                            <li>Support site assessments, slope stability, and settlement evaluations.</li>
-                            <li>Collaborate with teams on design and construction solutions.</li>
-                        </ul>
-                    </div>
-                <div class="experience">
-                    <div class="experience-item">
-                        <h3>Teaching/Research Assistant</h3>
-                        <p class="company">University of Mississippi, Oxford, MS <span>| January 2021 - December 2024</span></p>
-                        <ul>
-                            <li>Conduct research on groundwater prediction using machine learning and remote sensing techniques.</li>
-                            <li>Assist in teaching civil engineering courses, receiving positive feedback from students and faculty.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <h3>Civil Engineer</h3>
-                        <p class="company">Shatec Engineering Consultants, LLC, CA <span>| October 2020 - January 2021</span></p>
-                        <ul>
-                            <li>Performed seepage analysis using SEEP/W software, reducing water leakage by 15%.</li>
-                            <li>Conducted soil settlement analysis and submitted detailed reports.</li>
-                            <li>Generated predictive reports for peak temperatures in concrete piling using advanced software.</li>
-                            <li>Evaluated traffic accidents to contribute to safer road designs.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <h3>Civil Engineer, Intern</h3>
-                        <p class="company">LEEWAN Company, Irbid, Jordan <span>| June 2018 - August 2018</span></p>
-                        <ul>
-                            <li>Evaluated site engineering plans and ensured field implementation by comparing engineering plans with completed work.</li>
-                            <li>Supervised field work by daily directing staff.</li>
-                            <li>Wrote weekly detailed progress reports.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="container">
-                <h2>Skills and Certifications</h2>
-                <div class="skills">
-                    <div class="skill-category">
-                        <h3>Technical Skills</h3>
-                        <ul>
-                            <li>Python (Xarray, Pandas)</li>
-                            <li>TensorFlow</li>
-                            <li>MATLAB</li>
-                            <li>GIS</li>
-                            <li>AutoCAD</li>
-                            <li>REVIT</li>
-                            <li>SAP2000</li>
-                            <li>ETABS</li>
-                            <li>PROKON</li>
-                        </ul>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Professional Skills</h3>
-                        <ul>
-                            <li>Machine Learning</li>
-                            <li>Artificial Neural Networks</li>
-                            <li>Statistical Inference</li>
-                            <li>Data Analysis</li>
-                            <li>Remote Sensing</li>
-                        </ul>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Languages</h3>
-                        <ul>
-                            <li>English (Fluent)</li>
-                            <li>Arabic (Native)</li>
-                        </ul>
-                    </div>
-                    <div class="skill-category">
-                        <h3>Certifications</h3>
-                        <ul>
-                            <li>EIT in the State of Mississippi - since September 2023</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="publications" class="section bg-light">
-            <div class="container">
-                <h2>Publications and Presentations</h2>
-                <div class="publications">
-                    <h3>Publications</h3>
-                    <ul>
-                        <li>
-                            Awawdeh, A. R., Yasarer, H. I., Ghaffari, Z., &amp; Yarbrough, L. D. (2025). "<a href="https://civilejournal.org/index.php/cej/article/view/5497/0" target="_blank">Downscaling GRACE Data for Improved Groundwater Forecasting Using Artificial Neural Networks</a>." <em>Civil Engineering Journal</em>, 11(2). https://doi.org/10.28991/CEJ-2025-011-02-01
-                        </li>
-
-
-                        <li>
-                            Heintzman, L. J., Ghaffari, Z., Awawdeh, A. R., Barrett, D. E., Yarbrough, L. D., Easson, G., Moore, M. T., Locke, M. A., &amp; Yasarer, H. I. (2024). "<a href="https://doi.org/10.3390/hydrology11110186" target="_blank">Assessing differences in groundwater hydrology dynamics between in-situ measurements and GRACE-derived estimates via machine learning: A test-case of consequences for agroecological relationships within the Yazoo-Mississippi Delta (USA)</a>." <em>Hydrology</em>. https://doi.org/10.3390/hydrology11110186
-                        </li>
-
-                        <li>
-                            Alshannaq, A. A., &amp; Awawdeh, A. R. (2024). "<a href="https://ascelibrary.org/doi/10.1061/JCCOF2.CCENG-4483" target="_blank">Implementation of machine learning in predicting pin-bearing strength of aged and non-aged pultruded GFRP composites</a>." <em>Journal of Composites for Construction</em>, 28(3). https://ascelibrary.org/doi/10.1061/JCCOF2.CCENG-4483
-                        </li>
-                        <li>
-                            Ghaffari, Z., Easson, G., Yarbrough, L. D., Awawdeh, A. R., Jahan, M. N., &amp; Ellepola, A. (2023). "<a href="https://doi.org/10.3390/s23146428" target="_blank">Using downscaled GRACE mascon data to assess total water storage in Mississippi Alluvial Plain aquifer</a>." <em>Sensors</em>, 23(14), 6428. https://doi.org/10.3390/s23146428
-                        </li>
-                    </ul>
-                </div>
-                
-                <div class="presentations">
-                    <h3>Presentations</h3>
-                    <ul>
-                        <li>"Advancing Groundwater Prediction in the Mississippi Delta: Integrating Downscaled GRACE Data and Artificial Neural Networks" - AGU Fall Meeting, San Francisco, CA, December 2023</li>
-                        <li>"Scaling Down GRACE Data for Smaller Regions" - Mississippi Water Resources Conference, Starkville, MS, March 2023</li>
-                        <li>"Downscaling GRACE Equivalent Water Thickness Data for Mississippi Using Neural Nets" - Mississippi Water Resources Conference, Starkville, MS, April 2022</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="section">
-        <div class="container">
-            <p>&copy; 2024 Abdel Rahman Awawdeh. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script>
-        // JavaScript code can be added here if necessary
-        // For example, initializing any libraries or adding interactive functionality
-    </script>
+  <footer id="contact">
+    <div class="wrap bottom">
+      <a class="footer-email" href="mailto:abdel.resume96@gmail.com" aria-label="Get in touch by email" title="abdel.resume96@gmail.com">
+        Get in touch <svg aria-hidden="true" class="arrow"><use href="#diagonal"/></svg>
+      </a>
+      <nav aria-label="Contact">
+        <a href="https://www.linkedin.com/in/awawdah-abdel-rahman/" target="_blank" rel="noopener noreferrer">
+          LinkedIn <svg aria-hidden="true" class="arrow"><use href="#diagonal"/></svg>
+        </a>
+        <a href="https://x.com/awawdeh_abd" target="_blank" rel="noopener noreferrer">
+          X <svg aria-hidden="true" class="arrow"><use href="#diagonal"/></svg>
+        </a>
+        <a href="#top" class="back" aria-label="Back to top">
+          <svg aria-hidden="true" class="arrow"><use href="#arrow"/></svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
